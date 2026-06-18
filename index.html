@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>el duo troll jk+rll</title>
+    <style>
+        /* Estilos generales y fondo */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif; /* Tipografía seria y formal */
+            /* Fondo del Volibear viejo */
+            background-image: url('https://static.wikia.nocookie.net/leagueoflegends/images/8/87/Volibear_OriginalSkin_old2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #f0e6d2; /* Color dorado claro estilo LoL */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px 0;
+            box-sizing: border-box;
+        }
+
+        /* Capa oscura para que el texto sea legible */
+        .overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+
+        /* Contenedor del formulario estilo Hextech/Formal */
+        .container {
+            background: rgba(10, 20, 40, 0.95);
+            border: 2px solid #c8aa6e;
+            border-radius: 8px;
+            padding: 40px;
+            max-width: 480px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(200, 170, 110, 0.4);
+            position: relative;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #c8aa6e;
+        }
+
+        p.subtitulo {
+            font-size: 14px;
+            margin-bottom: 5px;
+            font-style: italic;
+            color: #a09b8c;
+        }
+
+        p.vestimenta {
+            font-size: 12px;
+            color: #c8aa6e;
+            margin-bottom: 25px;
+            font-style: italic;
+            border-bottom: 1px dashed rgba(200, 170, 110, 0.3);
+            padding-bottom: 15px;
+        }
+
+        /* Estilos de los inputs y select */
+        input[type="text"], input[type="date"], select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #c8aa6e;
+            background: #010a13;
+            color: #f0e6d2;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #f0e6d2;
+            box-shadow: 0 0 5px #c8aa6e;
+        }
+
+        /* Estilo especial para las opciones del select */
+        select option {
+            background: #010a13;
+            color: #f0e6d2;
+        }
+
+        /* Contenedor de Términos y Condiciones */
+        .terminos-container {
+            display: flex;
+            align-items: flex-start;
+            text-align: left;
+            margin: 20px 0;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            color: #a09b8c;
+            line-height: 1.4;
+        }
+
+        .terminos-container input[type="checkbox"] {
+            margin-top: 3px;
+            margin-right: 10px;
+            cursor: pointer;
+            accent-color: #c8aa6e;
+        }
+
+        /* Botón de enviar */
+        button {
+            background-color: #c8aa6e;
+            color: #010a13;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 4px;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        button:hover {
+            background-color: #f0e6d2;
+            box-shadow: 0 0 10px #f0e6d2;
+        }
+
+        /* Cartel de éxito (oculto por defecto) */
+        #mensaje-exito {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #0d2b1f;
+            border: 2px solid #46c28e;
+            color: #46c28e;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    
+    <div class="container">
+        <h1>el duo troll jk+rll</h1>
+        <p class="subtitulo">Convocatoria oficial y formal para la Grieta del Invocador.</p>
+        <p class="vestimenta">Código de vestimenta estricto: Pijama, ropa cómoda o armadura de oso.</p>
+
+        <form id="formulario-lol">
+            <input type="text" id="nombre" placeholder="Nombre y Apellido del Convocado" required>
+            <input type="text" id="usuario" placeholder="Usuario de League of Legends" required>
+            <input type="date" id="fecha" required>
+
+            <select id="rol" required>
+                <option value="" disabled selected>Selecciona tu rol de preferencia</option>
+                <option value="top">Top (pero vas a ir Support)</option>
+                <option value="jungle">Jungla (pero vas a ir Support)</option>
+                <option value="mid">Mid (pero vas a ir Support)</option>
+                <option value="adc">ADC (pero vas a ir Support)</option>
+                <option value="support">Support (Tu destino natural)</option>
+            </select>
+
+            <div class="terminos-container">
+                <input type="checkbox" id="terminos" required>
+                <label for="terminos">Acepto los términos y condiciones de la convocatoria, comprometiéndome formalmente a no tiltearme, no robar farm y no trollear de forma voluntaria durante las partidas.</label>
+            </div>
+
+            <button type="submit">Enviar Confirmación</button>
+        </form>
+
+        <div id="mensaje-exito">
+            ¡Turno guardado! Más te vale no faltar o sale report instantáneo.
+        </div>
+    </div>
+
+    <script>
+        // Lógica para que el selector de fecha no permita elegir días anteriores a hoy
+        const inputFecha = document.getElementById('fecha');
+        const hoy = new Date();
+        hoy.setMinutes(hoy.getMinutes() - hoy.getTimezoneOffset());
+        inputFecha.min = hoy.toISOString().split('T')[0];
+
+        // Lógica del botón enviar
+        document.getElementById('formulario-lol').addEventListener('submit', function(evento) {
+            evento.preventDefault(); // Evita que la página recargue
+
+            // Oculta el formulario y muestra el mensaje
+            this.style.display = 'none';
+            document.getElementById('mensaje-exito').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
